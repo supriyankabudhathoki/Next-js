@@ -6,7 +6,7 @@ export default function Header() {
     <header>
       <main>
       <div>
-        <ul>
+       {/*  <ul>
           <li>
             <Link href="/">
             Home
@@ -22,7 +22,7 @@ export default function Header() {
             Course
             </Link>
           </li>
-        </ul>
+        </ul> */}
       </div>
        </main>
     </header>
